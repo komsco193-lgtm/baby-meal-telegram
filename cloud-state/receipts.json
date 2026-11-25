@@ -149,5 +149,18 @@
     ],
     "total": 5,
     "sentAt": "2026-11-18T19:13:13.621Z"
+  },
+  "week-2026-11-30": {
+    "hash": "f16f9eb073ff3df9a6c75c949438e8bedf2f4e23a6195221ffdfd73797c971e3",
+    "status": "sent",
+    "messageIds": [
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "total": 5,
+    "sentAt": "2026-11-25T20:20:19.978Z"
   }
 }
